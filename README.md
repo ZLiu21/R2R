@@ -1,6 +1,6 @@
-# [From Retrieval to Recognition: Knowledge-Enhanced Post-training of Time Series Foundation Models for Classification](https://openreview.net/pdf?id=yqUEv3yP3e)
+# From Retrieval to Recognition: Knowledge-Enhanced Post-training of Time Series Foundation Models for Classification
 
-This is the training code for our paper **From Retrieval to Recognition: Knowledge-Enhanced Post-training of Time Series Foundation Models for Classification** (NeurIPS-26).
+This is the training code for our paper [*"From Retrieval to Recognition: Knowledge-Enhanced Post-training of Time Series Foundation Models for Classification"*](https://openreview.net/forum?id=yqUEv3yP3e) (NeurIPS-26).
 
 ## 🧭 Abstract
 
@@ -18,7 +18,7 @@ R2R is evaluated on **128 UCR datasets**, **30 additional datasets**, and **10 U
 **Download Links:**
 - **UCR Archive (128 datasets):** [UCRArchive_2018.zip](https://www.cs.ucr.edu/~eamonn/time_series_data_2018/UCRArchive_2018.zip)
 - **30 Additional Datasets:** [Google Drive](https://drive.google.com/file/d/1vuh6mgNrNKjHr9MMRQP0J0_gGA4dE7E3/view?usp=sharing)
-- **UEA Archive (30 datasets, 10 used):** [Multivariate2018_arff.zip](http://www.timeseriesclassification.com/Downloads/Archives/Multivariate2018_arff.zip)
+- **UEA Archive (30 datasets, 10 used):** [Multivariate UEA datasets](http://www.timeseriesclassification.com)
 
 Please refer to **page 13** of the [PDF](https://www.cs.ucr.edu/~eamonn/time_series_data_2018/BriefingDocument2018.pdf) document for the password to access the zipped file of the UCR archive (128 datasets).
 
